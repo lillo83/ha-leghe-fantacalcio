@@ -1,0 +1,13 @@
+{
+  "domain": "leghe_fantacalcio",
+  "name": "Leghe Fantacalcio",
+  "version": "0.1.0",
+  "config_flow": true,
+  "documentation": "https://github.com/lillo83/ha-leghe-fantacalcio",
+  "issue_tracker": "https://github.com/lillo83/ha-leghe-fantacalcio/issues",
+  "codeowners": [
+    "@lillo83"
+  ],
+  "iot_class": "cloud_polling",
+  "requirements": []
+}
