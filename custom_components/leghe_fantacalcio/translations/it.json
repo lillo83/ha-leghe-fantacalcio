@@ -13,8 +13,11 @@
       }
     },
     "error": {
-      "invalid_auth": "Credenziali rifiutate o squadra non trovata",
-      "cannot_connect": "Connessione fallita o risposta API non supportata"
+      "invalid_auth": "Login rifiutato dal server",
+      "cannot_connect": "Connessione fallita o risposta API non supportata",
+      "team_not_found": "Login riuscito, ID squadra non trovato",
+      "token_missing": "Squadra trovata, token della lega mancante",
+      "competition_denied": "Login riuscito, accesso alla competizione rifiutato"
     },
     "abort": {
       "already_configured": "Già configurata"
