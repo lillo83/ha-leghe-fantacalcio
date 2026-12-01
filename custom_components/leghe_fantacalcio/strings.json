@@ -13,8 +13,11 @@
       }
     },
     "error": {
-      "invalid_auth": "Authentication failed or team not found",
-      "cannot_connect": "Cannot connect or unsupported API response"
+      "invalid_auth": "Login rejected by server",
+      "cannot_connect": "Cannot connect or unsupported API response",
+      "team_not_found": "Login successful, team ID not found",
+      "token_missing": "Team found, league token missing",
+      "competition_denied": "Login successful, competition access rejected"
     },
     "abort": {
       "already_configured": "Already configured"
