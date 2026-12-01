@@ -1,0 +1,3 @@
+# v0.1.0 – prototipo sperimentale
+
+Accesso in sola lettura, login e due sensori giornata. Rosa, classifica e live non ancora implementati. API non ufficiale, non testata con account reale. Riferimento tecnico: https://github.com/francecesco/fanta-lineup-bot (endpoint osservati, implementazione indipendente). Verificare condizioni d'uso prima della distribuzione. Non condividere password, token o risposte API. Installazione manuale: copiare custom_components/leghe_fantacalcio in /config/custom_components/, riavviare HA e aggiungere l'integrazione. Il repository privato non è ancora una distribuzione HACS pubblica.
