@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Leghe Fantacalcio",
+        "data": {
+          "username": "Nome utente",
+          "password": "Password",
+          "team_name": "Nome squadra",
+          "team_id": "ID squadra",
+          "competition_id": "ID competizione"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Credenziali rifiutate o squadra non trovata",
+      "cannot_connect": "Connessione fallita o risposta API non supportata"
+    },
+    "abort": {
+      "already_configured": "Già configurata"
+    }
+  }
+}
